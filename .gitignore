@@ -1,0 +1,9 @@
+# PlatformIO / build artefacts (this lib is consumed as source, never built standalone)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editor / OS
+.vscode/
+.DS_Store
+*.swp

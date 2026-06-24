@@ -1,0 +1,16 @@
+{
+  "name": "LD2410S_Presence",
+  "version": "0.1.0",
+  "description": "LD2410S per-gate adaptive presence detection (PIR replacement). Radar UART protocol + auto-calibrating per-gate baseline algorithm with NVS persistence. No networking — the host app owns transport (HTTP/MQTT/cellular). Portable across ESP32 (Arduino).",
+  "keywords": "radar, ld2410s, presence, occupancy, pir, esp32",
+  "authors": [
+    { "name": "Morten Guldager" }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MortenGuldager/LD2410S_Presence.git"
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "license": "MIT"
+}
